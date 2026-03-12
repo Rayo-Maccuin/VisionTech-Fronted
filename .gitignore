@@ -1,0 +1,32 @@
+# dependencies
+/node_modules
+
+# build
+/build
+/dist
+
+# environment variables
+.env
+.env.*
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+# testing
+/coverage
+
+# cypress videos y screenshots
+cypress/videos
+cypress/screenshots
